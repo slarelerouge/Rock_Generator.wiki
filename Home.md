@@ -14,7 +14,7 @@ The Generator is still at early stage of development.
 ## Example
 (right click and view image to see it in full scale)
 [![](https://zupimages.net/up/20/06/ypb3.png)](https://zupimages.net/up/20/06/ypb3.png)
-[![](https://zupimages.net/up/20/06/lnx2.png){:height="36px" width="36px"}](https://zupimages.net/up/20/06/lnx2.png)
+[![20%](https://zupimages.net/up/20/06/lnx2.png)](https://zupimages.net/up/20/06/lnx2.png)
 
 ## Node description:
 ### Rock_Cut
