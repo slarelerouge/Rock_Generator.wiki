@@ -7,9 +7,9 @@ Rock_Generator is a GPL licensed set of nodes for SideFx Houdini. They help to d
 The Generator is still at early stage of development.
 
 ## Node description:
-Rock_Cut
+### Rock_Cut
 tbd
-Rock_Merge
+### Rock_Merge
 tbd
-Rock Shape
+### Rock Shape
 tbd
