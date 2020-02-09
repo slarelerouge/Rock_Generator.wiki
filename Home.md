@@ -12,7 +12,7 @@ The Generator is still at early stage of development.
 * The idea is to shape our rock at different scale.
 
 ## Example
-(right click and vies image to see it in full scale)
+(right click and view image to see it in full scale)
 ![](https://zupimages.net/up/20/06/ypb3.png)
 
 ## Node description:
