@@ -19,5 +19,7 @@ The Generator is still at early stage of development.
 tbd
 ### Rock_Merge
 tbd
-### Rock Shape
+### Rock_Shape
+tbd
+### Rock_Detail
 tbd
