@@ -14,7 +14,7 @@ The Generator is still at early stage of development.
 ## Example
 (right click and view image to see it in full scale)
 [![](https://zupimages.net/up/20/06/ypb3.png)](https://zupimages.net/up/20/06/ypb3.png)
-[![](https://zupimages.net/up/20/06/lnx2.png){:height="50%" width="50%"}](https://zupimages.net/up/20/06/lnx2.png)
+[![](https://zupimages.net/up/20/06/lnx2.png | width=100)](https://zupimages.net/up/20/06/lnx2.png)
 <img src="https://zupimages.net/up/20/06/lnx2.png" width="40%">
 
 ## Node description:
